@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f1ebdd">
+  <meta name="description" content="백제금동대향로 속 생명을 자연사와 인문학으로 읽는 디지털 필드북 전시">
+  <title>생명을 품다 — 향로 속 생명도감</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Grandiflora+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#cover" aria-label="전시 첫 화면"><b>백제금동대향로</b><span>생명을 품다</span></a>
+    <button id="sound-toggle" class="sound" type="button" aria-pressed="false"><span>소리</span><i aria-hidden="true"></i><span class="sound-state">꺼짐</span></button>
+  </header>
+
+  <div class="landscape" aria-label="향로의 자연·생명 세계에서 영감을 받은 움직이는 풍경">
+    <div class="sky"><span class="cloud c1"></span><span class="cloud c2"></span><span class="bird">⌁</span></div>
+    <svg viewBox="0 0 1440 210" preserveAspectRatio="none" aria-hidden="true">
+      <path class="mountain back" d="M0 118L130 72l106 28 142-70 132 75 125-48 120 58 129-73 123 69 104-42 149 59v82H0z"/>
+      <path class="mountain front" d="M0 155l160-55 142 59 156-85 132 86 154-63 127 65 150-83 154 81 145-55 120 66v39H0z"/>
+      <path class="river" d="M516 145c132-14 246-10 352 10 121 22 251 15 397-19-140 56-298 79-469 59-116-13-209-30-280-50z"/>
+    </svg>
+    <div class="creature deer" title="사슴"><span>♧</span></div>
+    <div class="creature monkey" title="원숭이"><span>●</span></div>
+    <div class="creature tiger" title="호랑이"><span>≋</span></div>
+    <div id="cameo" class="cameo" aria-hidden="true"></div>
+    <p>실제 백제의 자연 복원이 아닌, 향로의 생명 세계에서 영감을 받은 풍경입니다.</p>
+  </div>
+
+  <nav id="bookmarks" class="bookmarks" aria-label="생명 분류 책갈피" hidden>
+    <button data-category="land">땅</button><button data-category="water">물</button><button data-category="sky">하늘</button><button data-category="imagined">상상</button>
+  </nav>
+  <button id="mobile-index" class="mobile-index" type="button" hidden>목차</button>
+
+  <main id="main">
+    <section id="cover" class="cover panel">
+      <div class="cover-copy">
+        <p class="overline">백제금동대향로</p>
+        <h1>생명을<br>품다</h1>
+        <p class="subtitle">향로 속 생명도감</p>
+        <p class="lede">하나의 향로 안에 깃든 86개의 얼굴.<br>작은 형상에서 시작해 생명의 삶과 의미를 따라갑니다.</p>
+        <a class="open-book page-turn" href="#about"><span>책 펼치기</span><b>↓</b></a>
+      </div>
+      <div class="model-wrap">
+        <div class="model-halo"></div>
+        <model-viewer id="main-model" src="assets/models/baekje-incense-burner.glb" alt="백제금동대향로 3D 모델" camera-controls auto-rotate auto-rotate-delay="900" rotation-per-second="5deg" shadow-intensity=".7" exposure="2.2" environment-image="neutral" interaction-prompt="none">
+          <div slot="poster" class="model-poster"><span>3D 유물을 불러오는 중</span></div>
+        </model-viewer>
+        <p class="model-guide"><span>↔</span> 드래그해 돌려보고 · 스크롤로 확대하세요</p>
+        <p id="model-error" class="model-error" hidden>3D 모델을 불러오지 못했습니다. 파일 경로를 확인해 주세요.</p>
+      </div>
+      <div class="folio">01</div>
+    </section>
+
+    <section id="about" class="about panel">
+      <div class="section-head"><p class="overline">01 / 향로 소개</p><h2>62.3cm 안에<br>펼쳐진 세계</h2></div>
+      <p class="intro">1993년 부여 능산리 절터에서 출토된 백제금동대향로는 높이 62.3cm의 향로입니다. 산과 연꽃 사이에는 수많은 사람과 동물, 상상의 존재가 함께 표현되어 있습니다.</p>
+      <div class="tiers">
+        <article><span>01 / 상단</span><h3>산과 생명의 세계</h3><p>산과 인물, 동물, 상상의 존재가 한 장면 안에 어우러집니다.</p><small>도교적 이상세계를 떠올리게 하는 표현과 연결해 해석되기도 합니다.</small></article>
+        <article><span>02 / 중단</span><h3>연꽃 위의 세계</h3><p>활짝 핀 연꽃과 그 위의 인물·동물이 함께 나타납니다.</p><small>불교의 연화화생과 연결되는 해석이 제시됩니다.</small></article>
+        <article><span>03 / 하단</span><h3>세계를 받치는 용</h3><p>한 마리의 용이 향로 전체를 아래에서 힘차게 떠받칩니다.</p><small>서로 다른 사상과 생명이 한 오브제 안에서 이어집니다.</small></article>
+      </div>
+    </section>
+
+    <section id="faces" class="faces panel">
+      <p class="overline">02 / 확인된 얼굴</p><strong class="count">86</strong><h2>확인된 얼굴</h2>
+      <div class="face-counts"><span>사람 <b>19</b></span><span>동물 <b>55</b></span><span>상상의 동물 <b>12</b></span></div>
+      <p>86개의 얼굴 가운데<br>우리는 생명을 따라갑니다.</p>
+      <a class="faces-link page-turn" href="#life-index">생명들을 만나러 가기 <b>→</b></a>
+    </section>
+
+    <section id="life-index" class="life-index panel">
+      <div class="section-head"><p class="overline">03 / 생명 목차</p><h2>향로 속<br>생명들</h2></div>
+      <p class="index-intro">형상을 고르면 같은 책 안에서 한 생명의 장이 열립니다. 물음표는 아직 이름을 확정하기 어려운 존재입니다.</p>
+      <div class="category-filters" role="group" aria-label="생명 분류"><button class="active" data-filter="all">모두</button><button data-filter="land">땅</button><button data-filter="water">물</button><button data-filter="sky">하늘</button><button data-filter="imagined">상상</button></div>
+      <div id="animal-grid" class="animal-grid"></div>
+    </section>
+
+    <section id="detail" class="detail panel" aria-live="polite">
+      <div class="detail-heading"><p id="animal-kicker" class="overline"></p><h2 id="animal-title"></h2><p id="animal-status" class="uncertain"></p></div>
+      <section class="chapter artifact-chapter" data-step="1">
+        <div class="chapter-copy"><span class="chapter-no">01</span><p class="overline">향로 속 모습</p><h3>작은 형상을<br>먼저 봅니다</h3><h4>어디에 있을까?</h4><p id="artifact-location"></p><h4>어떤 모습일까?</h4><p id="artifact-shape"></p></div>
+        <div class="artifact-view"><model-viewer id="detail-model" src="assets/models/baekje-incense-burner.glb" alt="향로에서 형상의 위치를 살펴보기 위한 3D 모델" camera-controls shadow-intensity=".7" exposure="2.2" environment-image="neutral" interaction-prompt="none"></model-viewer><span>실제 향로 3D에서 형상을 찾아보세요</span></div>
+      </section>
+      <section class="chapter nature-chapter" data-step="2"><div id="nature-visual" class="field-visual" role="img"></div><div class="chapter-copy"><span class="chapter-no">02</span><p class="overline">자연사 / 자연과학</p><h3>실제로는<br>어떻게 살까?</h3><p id="nature-body"></p><button id="more-toggle" class="text-button" aria-expanded="false">더 알아보기 +</button><p id="nature-more" class="more" hidden></p></div></section>
+      <section class="chapter baekje-chapter" data-step="3"><div class="chapter-copy"><span class="chapter-no">03</span><p class="overline">백제의 시선</p><h3>백제에서는<br>어떻게 보았을까?</h3><p id="baekje-body"></p><aside class="evidence"><b>자료를 읽는 태도</b><p>직접 자료가 충분하지 않은 경우 그 공백도 하나의 정보로 남깁니다.</p></aside></div><div class="paper-cut" aria-hidden="true"><span>百濟</span></div></section>
+      <section class="chapter other-chapter" data-step="4"><div class="chapter-copy wide"><span class="chapter-no">04</span><p class="overline">다른 문화의 시선</p><h3>다른 곳에서는<br>어떻게 보았을까?</h3><p id="other-intro"></p><div id="culture-cards" class="culture-cards"></div></div></section>
+      <section class="chapter quiz-chapter" data-step="5"><div class="quiz-card"><span class="chapter-no">05</span><p class="overline">알고 계셨나요?</p><h3 id="quiz-question"></h3><div id="quiz-options" class="quiz-options"></div><p id="quiz-result" class="quiz-result" aria-live="polite"></p></div></section>
+      <section class="completion" data-step="6"><p id="complete-number" class="overline"></p><h3>끝까지 읽음 <em>✓</em></h3><p id="complete-copy"></p><div class="prev-next"><button id="prev-animal">← 이전 생명</button><button id="next-animal">다음 생명 →</button></div></section>
+    </section>
+
+    <section id="last-note" class="last-note panel"><p class="overline">06 / 마지막 기록</p><h2>아직 끝나지 않은 이야기</h2><p>향로 속 생명들을 만났지만 아직 알지 못하는 것도 많습니다.<br>당신에게 새롭게 생긴 질문은 무엇인가요?</p><form id="note-form"><label for="favorite">가장 기억에 남은 생명</label><select id="favorite"></select><label for="question">나의 질문</label><div class="question-line"><span>나는</span><input id="question" maxlength="80" required placeholder="새롭게 궁금해진 것"><span>이 궁금하다.</span></div><button>궁금증 기록하기</button><p id="saved-note" aria-live="polite"></p></form></section>
+  </main>
+
+  <div id="reading-progress" class="reading-progress" hidden><span id="progress-name"></span><div class="track"><i id="progress-fill"></i><b id="progress-animal" aria-hidden="true"></b></div><span id="progress-number"></span></div>
+  <div id="sheet-backdrop" class="sheet-backdrop" hidden></div><aside id="index-sheet" class="index-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden><button id="sheet-close" class="sheet-close" aria-label="목차 닫기">×</button><p class="overline">INDEX</p><h2 id="sheet-title">생명 목차</h2><div id="sheet-categories" class="sheet-categories"></div><div id="sheet-animals" class="sheet-animals"></div></aside>
+  <script src="app.js"></script>
+</body>
+</html>
